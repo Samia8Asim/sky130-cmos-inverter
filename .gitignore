@@ -1,0 +1,13 @@
+# Backups & temporary tool files
+backups/
+top.klay.gds
+top.klay.klib
+sky130_drc.txt
+
+# Generated netlists & extraction logs
+inverter_dc_tb.spice
+inverter_magic.spice
+inverter.pex.spice
+inverter.pex.log
+*.raw
+*.log
