@@ -46,7 +46,7 @@ Design, simulation, physical layout, and verification (DRC, LVS, PEX) of a CMOS 
 ![Magic Layout](images/magic_layout.png)[span_5](start_span)[span_5](end_span)
 
 ### KLayout GDS View (klayout)
-![KLayout View](images/klayout.png)[span_6](start_span)[span_6](end_span)
+![KLayout View](images/Klayout.png)[span_6](start_span)[span_6](end_span)
 
 ### Verification Summary
 * DRC (Magic): 0 errors (inverter.magic.drc)
